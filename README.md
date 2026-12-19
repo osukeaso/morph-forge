@@ -3,6 +3,7 @@
 Direct 3D outfit fitting for Windows x64. Fits clothing meshes (FBX, glTF, GLB, VRM) onto a rigged target avatar without needing the original source avatar or pair-specific conversion profiles.
 
 - **Windows x64 binary (`v1.0.0`):** https://github.com/osukeaso/morph-forge/releases/tag/v1.0.0 (`MorphForge.exe`)
+- **Instant offline Pro key (Base USDC):** https://polar-license-worker.x402-arbitrage-node.workers.dev/buy?product=morph-forge
 
 ![MorphForge synthetic comparison](comparison.gif)
 
