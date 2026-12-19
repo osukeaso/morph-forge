@@ -1,0 +1,815 @@
+{
+  "clearance_mm": 1.5,
+  "layers": [
+    {
+      "active_poses": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "before": {
+        "below_margin": 336,
+        "max_depth_mm": 8.884296669087947,
+        "min_mm": -8.884296669087947,
+        "penetrations": 336,
+        "vertices": 336
+      },
+      "poses": [
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.9277104510664815,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.9277104510664815,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.9277104510664815,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.9277104510664815,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.9277104510664815,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.9277104510664815,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.9277104510664815,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.6612136020644954,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.9277104510664815,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.2097147072480436,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.419414208809885,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.2327512448398434,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.9277104510664815,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.9277104510664815,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.9277104510664815,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.9277104510664815,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 0.7519999967930943,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 0.7519999973545628,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 0.7519999972442467,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.9277104510664815,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.9277104510664815,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.9277104510664815,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.9277104510664815,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.378322381530399,
+          "penetrations": 0,
+          "vertices": 336
+        }
+      ],
+      "pre_qp": [
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.9277104510664815,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.9277104510664815,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.9277104510664815,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.9277104510664815,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.9277104510664815,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.9277104510664815,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.9277104510664815,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.5773088872096432,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.9277104510664815,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.6411396292543265,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.8246716162718621,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 0.981531733333676,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.9277104510664815,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.9277104510664815,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.9277104510664815,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.9277104510664815,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 23,
+          "max_depth_mm": 0.0,
+          "min_mm": 0.1429798057249741,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.0272141656734521,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.0856946563586545,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.9277104510664815,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.9277104510664815,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.9277104510664815,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.9277104510664815,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.1872259352258163,
+          "penetrations": 0,
+          "vertices": 336
+        }
+      ],
+      "rest": {
+        "below_margin": 0,
+        "max_depth_mm": 0.0,
+        "min_mm": 1.9277104510664815,
+        "penetrations": 0,
+        "vertices": 336
+      },
+      "shapes": {
+        "ChestWide": {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.9817110249557464,
+          "penetrations": 0,
+          "vertices": 336
+        }
+      }
+    },
+    {
+      "active_poses": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "before": {
+        "below_margin": 336,
+        "max_depth_mm": 8.898445196769602,
+        "min_mm": -8.898445196769602,
+        "penetrations": 336,
+        "vertices": 336
+      },
+      "poses": [
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.7961861276835915,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.7961861276835915,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.7961861276835915,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.7961861276835915,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.7961861276835915,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.7961861276835915,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.7961861276835915,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.6647751694554704,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.7961861276835915,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.6840398459397932,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.5641793863362485,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.2757169278226055,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.7961861276835915,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.7961861276835915,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.7961861276835915,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.7961861276835915,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 0.7519999977728344,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 0.8327228131240332,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 0.7846002077761424,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.7961861276835915,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.7961861276835915,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.7961861276835915,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.7961861276835915,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.4100362864440694,
+          "penetrations": 0,
+          "vertices": 336
+        }
+      ],
+      "pre_qp": [
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.7961861276836055,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.7961861276836055,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.7961861276836055,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.7961861276836055,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.7961861276836055,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.7961861276836055,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.7961861276836055,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.4682307103845,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.7961861276836055,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.6420578201910692,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.6774062145432553,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 0.8132031643895341,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.7961861276836055,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.7961861276836055,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.7961861276836055,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.7961861276836055,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 5,
+          "max_depth_mm": 0.0,
+          "min_mm": 0.1801946156386617,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.075695113478168,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.0995503615607611,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.7961861276836055,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.7961861276836055,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.7961861276836055,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.7961861276836055,
+          "penetrations": 0,
+          "vertices": 336
+        },
+        {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.0160205536738722,
+          "penetrations": 0,
+          "vertices": 336
+        }
+      ],
+      "rest": {
+        "below_margin": 0,
+        "max_depth_mm": 0.0,
+        "min_mm": 1.7961861276835915,
+        "penetrations": 0,
+        "vertices": 336
+      },
+      "shapes": {
+        "ChestWide": {
+          "below_margin": 0,
+          "max_depth_mm": 0.0,
+          "min_mm": 1.949013017825452,
+          "penetrations": 0,
+          "vertices": 336
+        }
+      }
+    }
+  ],
+  "passed": true,
+  "pose_margin_mm": 0.75,
+  "pose_names": [
+    "arms down",
+    "raise 90",
+    "bend elbows",
+    "left reach",
+    "right reach",
+    "knees 135",
+    "cross-legged",
+    "sit",
+    "leg cross",
+    "twist L",
+    "twist R",
+    "squat",
+    "heel raise",
+    "stride L",
+    "stride R",
+    "dance",
+    "bow",
+    "lean L",
+    "lean R",
+    "neck",
+    "wrist",
+    "shoulders",
+    "ankles",
+    "crouch"
+  ]
+}
